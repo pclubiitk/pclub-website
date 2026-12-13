@@ -86,6 +86,9 @@ defaults:
 include:
   - _pages
 
+exclude:
+  - updating-scripts
+
 # Tags
 tag_page_dir:         tag
 tag_page_layout:      tag_page
