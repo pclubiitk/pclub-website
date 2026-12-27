@@ -30,7 +30,7 @@ In a sense, modern computer games already do this. You might have heard of the c
 
 So if we do go this route, we have to first choose a 3D fractal. One surprising thing was that suitable 3D fractals are not that easy to find! You might have heard of fractals like the Menger sponge, or other recursively created fractals. The main issue with these is that they tend to look boxy and repeat themselves, and don't have enough variety to be an interesting landscape to explore. There are also some reasons (Outlined in Appendix A, a bit more mathematical but quite interesting!) why we cannot have a perfect 3D fractal. So, in the end I decided to go with the classic Mandelbulb fractal. (It's quite popular as a trippy shape in films; it's used in Big Hero 6 as the wormhole, for example)
 
-![mandelbulb_overview](/images/fractalplanet/BJg8HN9ee7x.webp) 
+![mandelbulb_overview](/images/fractalplanet/BJg8HN9ee7x.webp){: style="display: block; margin-left: auto; margin-right: auto;" }
 <p style="text-align: center; color: #BBBBBB; font-style: italic;">The mandelbulb in its full glory</p>
 
 
@@ -285,3 +285,6 @@ All the words in this blog post have been written by me, without any LLM usage. 
 
 
 The coding part was heavily AI-assisted, mainly Claude Code. Parts of the codebase actually vary a lot in terms of AI usage, as a lot of this was partly experimentation to try and find a good workflow to use agentic coding to increase my productivity. I can say that a lot of this project would have been impractical without AI assistance due to its huge scope, number of features, and finicky math derivations that have been necessary while iterating the features. None of the assets or artwork used in the game was made by generative AI. 
+
+
+**Author**: Aaron Dominic
